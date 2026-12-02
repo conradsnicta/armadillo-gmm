@@ -2,7 +2,7 @@
 
 [![status](http://joss.theoj.org/papers/c7f0d840fec6ea426c07cf4a83f964f6/status.svg)](http://joss.theoj.org/papers/c7f0d840fec6ea426c07cf4a83f964f6)
 
-* The *gmm_diag* and *gmm_full* classes are included in recent versions of the [Armadillo C++ library](https://gitlab.com/armadillo-lib/armadillo-code)
+* The *gmm_diag* and *gmm_full* classes are included in recent versions of the [Armadillo C++ library](https://arma.sourceforge.net)
 
 * Documentation for the *gmm_diag* and *gmm_full* classes is available online: [https://arma.sourceforge.net/docs.html#gmm_diag](https://arma.sourceforge.net/docs.html#gmm_diag)
 
